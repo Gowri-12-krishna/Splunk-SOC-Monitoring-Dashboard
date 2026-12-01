@@ -46,11 +46,11 @@ The dashboard, titled **SOC Authentication Monitoring Dashboard**, contains seve
 
 **Figure 1 – Dashboard Upper Section**
 
-![Figure 1 - Dashboard Upper Section](Dashboard-Upper-Section.png)
+![Figure 1 - Dashboard Upper Section](dashboard upper section.png)
 
 **Figure 2 – Dashboard Lower Section**
 
-![Figure 2 - Dashboard Lower Section](Dashboard-Lower-Section.png)
+![Figure 2 - Dashboard Lower Section](dashboard lower section.png)
 
 ## Investigation and Analysis
 
@@ -75,15 +75,15 @@ The authentication dataset contained 96 events.
 
 **Figure 3 – Five-Minute Authentication Activity**
 
-![Figure 3 - Five Minute Activity](Five-Minute-Activity.png)
+![Figure 3 - Five Minute Activity](five-minute-correlation.png)
 
 **Figure 4 – Failed Attempts by Source IP and Username**
 
-![Figure 4 - Source IP Account Analysis](Source-IP-Account-Analysis.png)
+![Figure 4 - Source IP Account Analysis](source-ip-account-analysis.png)
 
 **Figure 5 – Failure and Success Correlation**
 
-![Figure 5 - Failure Success Correlation](Failure-Success-Correlation.png)
+![Figure 5 - Failure Success Correlation](failure-success-correlation.png)
 
 ## MITRE ATT&CK Mapping
 
