@@ -141,7 +141,7 @@ The brute-force and password-spraying alert searches documented in the report ar
 
 For the complete methodology, SPL queries, investigation results, dashboard implementation, and recommendations, refer to:
 
-[View the Project Report](Reports/Splunk_SOC_Authentication_Monitoring_Report_v2.pdf)
+[View the Project Report](Splunk_SOC_Authentication_Monitoring_Report_v2.pdf)
 
 ---
 
