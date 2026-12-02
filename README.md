@@ -99,20 +99,15 @@ The authentication dataset contained 96 events.
 Splunk-SOC-Monitoring-Dashboard/
 │
 ├── README.md
+├── Figure-1-Dashboard-Upper-Section.png
+├── Figure-2-Dashboard-Lower-Section.png
+├── Figure-3-Five-Minute-Activity.png
+├── Figure-4-Source-IP-Account-Analysis.png
+│── Figure-5-Failure-Success-Correlation.png
 │
-├── Screenshots/
-│   ├── README.md
-│   ├── Figure-1-Dashboard-Upper-Section.png
-│   ├── Figure-2-Dashboard-Lower-Section.png
-│   ├── Figure-3-Five-Minute-Activity.png
-│   ├── Figure-4-Source-IP-Account-Analysis.png
-│   └── Figure-5-Failure-Success-Correlation.png
+├── Splunk_SOC_Authentication_Monitoring_Report_v2.pdf
 │
-├── Reports/
-│   └── Splunk_SOC_Authentication_Monitoring_Report_v2.pdf
-│
-└── Dataset/
-    └── soc_authentication_lab_logs.csv
+└── soc_authentication_lab_logs.csv
 ```
 
 ## Skills Demonstrated
